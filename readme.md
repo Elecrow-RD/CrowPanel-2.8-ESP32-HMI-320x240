@@ -7,11 +7,14 @@
 |      | Hardware | Software | Remark |
 | ---- | -------- | -------- | ------ |
 | 1    | V1.0     | V1.0     | old |
-| 1    | V1.1     | V1.0     | old |
-| 1    | V2.0     | V1.0     | old |
-| 1    | V2.1     | V1.0     | latest |
+| 2    | V1.1     | V1.0     | old |
+| 3    | V2.0     | V1.0     | old |
+| 4    | V2.1     | V1.0     | old |
+| 5    | V2.2     | V1.0     | latest |
 
 **Version 2.0/2.1** upgrades the automatic download feature from Version 1.0.
+
+**Versions 2.2** is an optimized update based on the original version; the pin assignments remain unchanged, and the lessons and code are carried over from the previous version.
 
 ### 3, product information
 
